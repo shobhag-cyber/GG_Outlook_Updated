@@ -1,0 +1,3 @@
+pywin32>=305
+# Optional for scheduling
+# apscheduler>=3.10.1

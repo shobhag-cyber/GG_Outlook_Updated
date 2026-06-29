@@ -1,0 +1,361 @@
+=================================================================
+  📊 GoldenGate Replication – Daily AI Summary Report
+=================================================================
+  Date Range    : 2026-06-09 06:00  →  2026-06-09 09:00 (UTC)
+  Emails Scanned: 15
+  Folder        : GG_Mails
+  Generated At  : 2026-06-10 12:42
+=================================================================
+
+📊 GoldenGate (GG_Mails) – Daily AI Summary (10-06-2026)
+
+GG Daily Health Summary Overall Status:
+
+1.	Total GG_Mails : 15
+2.	SYNC           : 7 ✅
+3.	NOT-SYNC       : 3 ⚠️
+4.	GG-COUNT-Check-Status:
+		- Sync Count     : 7
+		- Not-Sync Count : 3
+
+Multiple tables out of sync:
+  • CTS-PRD-TO-CDB-PRD
+  • CDB-PRD-TO-HFA-PRD
+  • CDBPRD-TO-HFAPRD(MYSQL-10.24.20.90)-TO
+
+NOT SYNC:CTS-PRD-TO-CDB-PRD-GG-COUNT-Check-Status
+
+  Schema.Table                                     Source Count    Target Count   Difference  Remark
+  ------------------------------------------------------------------------------------------------
+  APCTS.PROP_GROUP_PROPS                          1,314,522,190   1,314,522,194            4  Difference
+  APCTS.PROP_AKAS                                   154,556,745     154,556,756           11  Difference
+  APCTS.PROP_PROPERTIES                             312,589,693     312,589,733           40  Difference
+  APCTS.PROP_SONGS                                  158,314,416     158,314,427           11  Difference
+  APCTS.PROP_SHARE_COLLECTORS                       978,845,966     978,846,364          398  Difference
+  APCTS.SPI_SHARE_OWNER_XREF                         10,255,069      10,255,068           -1  Difference
+  APCTS.PROP_NOTES                                  166,010,540     166,010,579           39  Difference
+  APCTS.PROP_SHARE_COLL_TERRITORIES               1,597,276,402   1,597,281,392         4990  Difference
+
+NOT SYNC:CDB-PRD-TO-HFA-PRD-GG-COUNT-Check-Status
+
+  Schema.Table                                     Source Count    Target Count   Difference  Remark
+  ------------------------------------------------------------------------------------------------
+  REPLICATION_RO.PROP_AKAS                          136,869,632     136,869,654           22  Difference
+  REPLICATION_RO.PROP_PROPERTIES                    312,546,123     312,546,179           56  Difference
+  REPLICATION_RO.PROP_SHARE_COLLECTORS              526,464,908     526,465,536          628  Difference
+  REPLICATION_RO.PROP_SHARE_COLL_TERRITORIES      1,595,865,926   1,595,865,956           30  Difference
+  REPLICATION_RO.PROP_SONGS                         158,274,291     158,274,297            6  Difference
+  REPLICATION_RO.PROP_NOTES                         155,291,785     155,291,798           13  Difference
+  REPLICATION_RO.SPI_PROPERTY_XREF                   74,064,901      74,065,063          162  Difference
+
+NOT SYNC:CDBPRD-TO-HFAPRD(MYSQL-10.24.20.90)-TO-GG-COUNT-Check-Status
+
+  Schema.Table                                     Source Count    Target Count   Difference  Remark
+  ------------------------------------------------------------------------------------------------
+  CDBPRD.MYSQL_SONGS                                 58,220,456      58,223,542         3086  Difference
+
+✅ 🟢 SYNC – Healthy Replication
+  • CDBDEV → HFATST ✅
+  • CTSTST → CDBDEV ✅
+  • HFAQA(MYSQL) → CDBDEV ✅
+  • CDBDEV → CTSTST ✅
+  • CDBPRD → HFAPRD(MYSQL10.24.20.90)TO ✅
+  • CDBPRD → CTSPRD ✅
+  • HFAPRD(MYSQL) → CDBPRD ✅
+
+  Schema.Table                                     Source Count    Target Count   Difference  Remark
+  ------------------------------------------------------------------------------------------------
+  CDBDEV.AFF_IP_ADDRESSES                             1,859,365       1,859,365            0  None
+  CDBDEV.AFF_IP_NAMES                                 6,339,793       6,339,793            0  None
+  CDBDEV.AFF_INTERESTED_PARTIES                       4,035,344       4,035,344            0  None
+  CDBDEV.AFF_HIERARCHY                                  811,393         811,393            0  None
+  CDBDEV.AFF_ROLES                                           15              15            0  None
+  CDBDEV.AFF_SOCIETIES                                      376             376            0  None
+  CDBDEV.AFF_MEMBERSHIP_AGREEMENTS                       13,984          13,984            0  None
+  CDBDEV.AFF_HIERARCHY_RIGHT_TYPES                    1,807,865       1,807,865            0  None
+  CDBDEV.AFF_LOOKUPS                                      1,062           1,062            0  None
+  CDBDEV.AFF_IP_CONTACT_POINTS                        1,729,207       1,729,207            0  None
+  CDBDEV.AFF_IP_CONT_POINT_TYPES                              3               3            0  None
+  CDBDEV.AFF_IP_CONTACTS                              1,518,772       1,518,772            0  None
+  CDBDEV.AFF_IP_CONTACT_TYPES                                59              59            0  None
+  CDBDEV.AFF_IP_CONTACT_RELATIONSHIP                  2,364,194       2,364,194            0  None
+  CDBDEV.AFF_TERRITORIES                                    251             251            0  None
+  CDBDEV.AFF_IP_NOTES                                 1,469,634       1,469,634            0  None
+  CDBDEV.AFF_IP_SOCIETIES                             1,021,508       1,021,508            0  None
+  CDBDEV.AFF_IP_PAYEES                                  410,914         410,914            0  None
+  CDBDEV.AFF_PARTY_XREF                                 491,624         491,624            0  None
+  CDBDEV.MC_SONG_WARNINGS                                42,397          42,397            0  None
+  CDBDEV.MC_ACCOUNTS                                      2,688           2,688            0  None
+  CDBDEV.PROP_MLC_STAT_TERMINATIONS                       2,488           2,488            0  None
+  CDBDEV.PROP_AKAS                                   44,408,972      44,408,972            0  None
+  CDBDEV.PROP_SHARE_ADMINS                           69,452,004      69,452,004            0  None
+  CDBDEV.PROP_SONGS                                  43,841,113      43,841,113            0  None
+  CDBDEV.PROP_SHARE_ADMIN_TERRITORIES                85,666,335      85,666,335            0  None
+  CDBDEV.PROP_SHARE_COLL_TERRITORIES                717,168,071     717,168,071            0  None
+  CDBDEV.PROP_PROPERTIES                             99,848,669      99,848,669            0  None
+  CDBDEV.PROP_SHARE_COLLECTORS                      104,501,804     104,501,804            0  None
+  CDBDEV.PROP_SOURCES                                    46,928          46,928            0  None
+  CDBDEV.PROP_RECORDINGS                             45,606,728      45,606,728            0  None
+  CDBDEV.PROP_COLLECTIONS                            34,408,351      34,408,351            0  None
+  CDBDEV.PROP_COLLECTION_RECORDS                     40,055,438      40,055,438            0  None
+  CDBDEV.PROP_PERFORMERS                             27,059,352      27,059,352            0  None
+  CDBDEV.PROP_SONG_WARNING_LOOKUP                           475             475            0  None
+  CDBDEV.PROP_GROUPS                                  9,728,057       9,728,057            0  None
+  CDBDEV.PROP_GROUP_PROPS                           513,823,015     513,823,015            0  None
+  CDBDEV.PROP_COLLECTOR_AGREEMENTS                    4,620,181       4,620,181            0  None
+  CDBDEV.PROP_AKA_TYPES                                      37              37            0  None
+  CDBDEV.PROP_NOTES                                  37,694,707      37,694,707            0  None
+  CDBDEV.MC_AGREEMENTS                                      432             432            0  None
+  CDBDEV.MC_AGREEMENT_DETAILS                           973,331         973,331            0  None
+  CDBDEV.MC_AGREEMENT_EXCLUSIONS                         47,157          47,157            0  None
+  CDBDEV.MC_SOLICITATIONS                                   156             156            0  None
+  CDBDEV.MC_SOLICITATION_INVITEES                     6,378,018       6,378,018            0  None
+  CDBDEV.MC_BLOCKS                                       17,402          17,402            0  None
+  CDBDEV.MC_EXCEPTIONS                                    5,338           5,338            0  None
+  CDBDEV.MC_MERGE                                       166,479         166,479            0  None
+  CDBDEV.MC_LICENSE_EXT_INFO                        302,590,199     302,590,199            0  None
+  CDBDEV.MC_LICENSE_REQUESTS                         33,941,271      33,941,271            0  None
+  CDBDEV.MC_LICENSE_CATALOGS                        328,008,911     328,008,911            0  None
+  CDBDEV.MC_LICENSE_HELP_TEXT                        54,467,113      54,467,113            0  None
+  CDBDEV.MC_LICENSE_PUBLISHERS                      536,749,045     536,749,045            0  None
+  CDBDEV.MC_LICENSE_SPECIAL_PARAMETERS              381,410,879     381,410,879            0  None
+  CDBDEV.MC_LICENSE_UPC                             250,405,779     250,405,779            0  None
+  CDBDEV.MC_LICENSES                                307,837,887     307,837,887            0  None
+  CDBDEV.MC_PARAGRAPH_CODES                                 813             813            0  None
+  CDBDEV.MC_DIST_MEMO_ADJ                                   342             342            0  None
+  CDBDEV.COPYRIGHT_CONTROL_SHARES                           968             968            0  None
+  CDBDEV.COPYRIGHT_CONTROL_SUMMARY                           14              14            0  None
+  CDBDEV.SPI_PROPERTY_XREF                           17,665,979      17,665,979            0  None
+  CDBDEV.ADVANCES                                           744             744            0  None
+  CDBDEV.ADVANCE_TRANSACTIONS                         2,793,501       2,793,501            0  None
+  CDBDEV.INVOICES                                           900             900            0  None
+  CDBDEV.INVOICE_CATEGORY_DETAILS                         3,448           3,448            0  None
+  CDBDEV.INVOICE_DETAILS                                  5,137           5,137            0  None
+  CDBDEV.ROYALTIES                                          112             112            0  None
+  CDBDEV.PFNIPRST                                             5               5            0  None
+  CDBDEV.REP_AFFILIATES                               4,031,612       4,031,612            0  None
+  CDBDEV.PAY_HOLD_TYPES                                      38              38            0  None
+  CDBDEV.SPI_PLUS_SONGS                                 307,691         307,691            0  None
+  CDBDEV.PROP_SHARE_COLL_USE_TYPES                    2,186,050       2,186,050            0  None
+  CDBDEV.PROP_SHARE_COLL_PLATFORM_TYPES                  95,517          95,517            0  None
+  CDBDEV.USER_ACCOUNTS_RELATE                             8,568           8,568            0  None
+  CDBDEV.HFA_AGREEMENTS                                     393             393            0  None
+  CDBDEV.HFA_AGREEMENT_DETAILS                          628,236         628,236            0  None
+  CDBDEV.HFA_AGREEMENT_EXCLUSIONS                        30,911          30,911            0  None
+  CTSTST.AFF_INTERESTED_PARTIES                       4,039,004       4,039,004            0  None
+  CTSTST.AFF_IP_ADDRESSES                             1,860,206       1,860,206            0  None
+  CTSTST.AFF_IP_NAMES                                 6,339,793       6,339,793            0  None
+  CTSTST.AFF_INTERESTED_PARTIES_ARCH                     79,020          79,020            0  None
+  CTSTST.AFF_IP_TYPES                                         8               8            0  None
+  CTSTST.AFF_PARTY_XREF                                 491,624         491,624            0  None
+  CTSTST.AFF_TERRITORIES                                    251             251            0  None
+  CTSTST.AFF_HIERARCHY                                  844,994         844,994            0  None
+  CTSTST.AFF_LOOKUPS                                      1,062           1,062            0  None
+  CTSTST.AFF_ROLES                                           15              15            0  None
+  CTSTST.AFF_IP_BANDS                                    17,468          17,468            0  None
+  CTSTST.AFF_MEMBERSHIP_AGREEMENTS                      208,286         208,286            0  None
+  CTSTST.AFF_HIERARCHY_RIGHT_TYPES                    1,807,865       1,807,865            0  None
+  CTSTST.AFF_IP_THRESHOLDS                              104,368         104,368            0  None
+  CTSTST.AFF_SOCIETIES                                      376             376            0  None
+  CTSTST.AFF_IP_ADDRESS_TYPES                                 8               8            0  None
+  CTSTST.AFF_IP_CONT_POINT_TYPES                              3               3            0  None
+  CTSTST.AFF_IP_CONTACT_POINTS                        1,729,207       1,729,207            0  None
+  CTSTST.AFF_IP_CONTACTS                              2,363,734       2,363,734            0  None
+  CTSTST.AFF_MA_TERRITORIES                           1,199,029       1,199,029            0  None
+  CTSTST.AFF_NAME_TYPES                                      18              18            0  None
+  CTSTST.AFF_IP_CONTACT_TYPES                                59              59            0  None
+  CTSTST.AFF_IP_CONTACT_RELATIONSHIP                  2,365,002       2,365,002            0  None
+  CTSTST.AFF_IP_ATTRIBUTES                                   52              52            0  None
+  CTSTST.AFF_IP_PAYEES                                  410,914         410,914            0  None
+  CTSTST.AFF_IP_NOTES                                 1,469,634       1,469,634            0  None
+  CTSTST.AFF_IP_SOCIETIES                             1,021,508       1,021,508            0  None
+  CTSTST.AFF_MEMBERSHIP_AGREEMENTS_HIST                 201,453         201,453            0  None
+  CTSTST.AFF_IP_COMPANY_HOLDS                            42,833          42,833            0  None
+  CTSTST.AFF_RIGHT_TYPES                                     26              26            0  None
+  CTSTST.AFF_COLL_AGREEMENT_TYPES                             2               2            0  None
+  CTSTST.MC_MERGE                                       332,968         332,968            0  None
+  CTSTST.MC_BLOCK_EXCEPTION_MAPS                          4,197           4,197            0  None
+  CTSTST.MC_BLOCKS                                       17,402          17,402            0  None
+  CTSTST.MC_DIST_MEMO_ADJ                                   342             342            0  None
+  CTSTST.MC_EXCEPTIONS                                    5,338           5,338            0  None
+  CTSTST.MC_LICENSEE_HOLDS                                    1               1            0  None
+  CTSTST.MC_BLOCK_HISTORY                                55,325          55,325            0  None
+  CTSTST.MC_EXCEPTION_HISTORY                            17,227          17,227            0  None
+  CTSTST.MC_SONG_WARNINGS                                42,397          42,397            0  None
+  CTSTST.PROP_COLLECTOR_AGREEMENTS                    9,262,719       9,262,719            0  None
+  CTSTST.PROP_GROUP_PROPS                           513,823,015     513,823,015            0  None
+  CTSTST.PROP_GROUPS                                  9,728,057       9,728,057            0  None
+  CTSTST.PROP_AKAS                                   56,586,869      56,586,869            0  None
+  CTSTST.PROP_SHARE_OWNERS                                    0               0            0  None
+  CTSTST.PROP_COLLECTION_RECORDS                     40,055,438      40,055,438            0  None
+  CTSTST.PROP_COLLECTIONS                            34,408,351      34,408,351            0  None
+  CTSTST.PROP_PERFORMERS                             27,059,352      27,059,352            0  None
+  CTSTST.PROP_PROPERTIES                             99,848,669      99,848,669            0  None
+  CTSTST.PROP_RECORDINGS                             45,606,859      45,606,859            0  None
+  CTSTST.PROP_SONG_WARNING_LOOKUP                           475             475            0  None
+  CTSTST.PROP_SONGS                                  43,841,113      43,841,113            0  None
+  CTSTST.PROP_SHARE_COLLECTORS                      324,295,578     324,295,578            0  None
+  CTSTST.PROP_SHARE_ADMINS                           69,452,004      69,452,004            0  None
+  CTSTST.PROP_SHARE_ADMIN_TERRITORIES                85,666,335      85,666,335            0  None
+  CTSTST.PROP_IP_RELATIONS                           26,819,045      26,819,045            0  None
+  CTSTST.PROP_SOURCES                                    46,928          46,928            0  None
+  CTSTST.PROP_AKA_TYPES                                      37              37            0  None
+  CTSTST.PROP_LOOKUPS                                       717             717            0  None
+  CTSTST.PROP_PROPERTY_TYPES                                  5               5            0  None
+  CTSTST.PROP_MLC_STAT_TERMINATIONS                       2,488           2,488            0  None
+  CTSTST.PROP_MS_SHARE_COLLECTORS                           256             256            0  None
+  CTSTST.PROP_AKAS_ARCH                               5,701,017       5,701,017            0  None
+  CTSTST.PROP_NOTES                                  44,469,489      44,469,489            0  None
+  CTSTST.PROP_PROP_COMPANY_HOLDS                             16              16            0  None
+  CTSTST.PROP_COMPANY_PROPERTIES                             34              34            0  None
+  CTSTST.PAY_HOLD_TYPES                                      38              38            0  None
+  CTSTST.SPI_PROPERTY_XREF                           17,665,979      17,665,979            0  None
+  CTSTST.SPI_SHARE_OWNER_XREF                         2,245,531       2,245,531            0  None
+  CTSTST.SPI_TRANSACTION_STATUS                       9,441,148       9,441,148            0  None
+  CTSTST.XXSEC_SUP_BANK_INFO                             21,939          21,939            0  None
+  CTSTST.MYSQL_CATALOG_RELATE                         1,384,252       1,384,252            0  None
+  CTSTST.MYSQL_SONGS                                 14,771,993      14,771,993            0  None
+  CTSTST.MYSQL_SONGS_AKA_TITLES                              37              37            0  None
+  CTSTST.MYSQL_SPLITS                                20,515,746      20,515,746            0  None
+  CTSTST.MYSQL_HISTORICAL_SPLITS                     37,519,773      37,519,773            0  None
+  CTSTST.MYSQL_PUBINFO                                  966,950         966,950            0  None
+  CTSTST.MYSQL_ADDRESS_HOLDS                            887,451         887,451            0  None
+  CTSTST.MYSQL_WRITERS                               23,483,341      23,483,341            0  None
+  CTSTST.MYSQL_WRITERS_ROLLUP                        14,669,672      14,669,672            0  None
+  CTSTST.MYSQL_SONG_RESOLUTION                          171,041         171,041            0  None
+  CTSTST.MYSQL_PUBLISHER_NAME_ADDRESS                 1,039,653       1,039,653            0  None
+  CTSTST.MYSQL_MEMOS                                      8,660           8,660            0  None
+  CTSTST.MYSQL_MEMO_SONG_DETAILS                          5,358           5,358            0  None
+  CTSTST.MLC_TRANSACTION_VIEW_HEADER                  3,910,475       3,910,475            0  None
+  CTSTST.MLC_TRANSACTION_VIEW_DETAILS                19,718,160      19,718,160            0  None
+  CTSTST.MLC_OC_DISPUTE_HEADER                            3,505           3,505            0  None
+  CTSTST.MLC_OC_DISPUTE_DETAILS                           5,617           5,617            0  None
+  CTSTST.MLC_OC_DISPUTE_TOP_PUB_DTL                      25,828          25,828            0  None
+  CTSTST.MLC_LOOKUPS                                         20              20            0  None
+  CTSTST.MLC_HIERARCHY_EXCEPTIONS                            30              30            0  None
+  CTSTST.MLC_SHARE_HOLD_EXCEPTIONS                            1               1            0  None
+  CTSTST.MLC_IP_PAYEES                                  236,092         236,092            0  None
+  CTSTST.MLC_SUBMITTER_VIEW_HEADER                   14,713,989      14,713,989            0  None
+  CTSTST.MLC_SV_PROP_ADM_PUBLISHERS                  10,071,615      10,071,615            0  None
+  CTSTST.MLC_SV_PROP_AKAS                               124,753         124,753            0  None
+  CTSTST.MLC_SV_PROP_IP_RELATIONS                    19,494,617      19,494,617            0  None
+  CTSTST.MLC_SV_PROP_ORG_PUBLISHERS                  16,509,454      16,509,454            0  None
+  CTSTST.MLC_SV_PROP_PROPERTIES                      14,713,987      14,713,987            0  None
+  CTSTST.MLC_SV_PROP_RECORDINGS                       1,372,280       1,372,280            0  None
+  CTSTST.MLC_SV_PROP_WRITERS                         25,868,908      25,868,908            0  None
+  CTSTST.PROP_PROPERTIES_VERSIONS                        12,666          12,666            0  None
+  CTSTST.REP_AFFILIATES                               4,031,612       4,031,612            0  None
+  CTSTST.SPI_PLUS_SONGS                                 307,691         307,691            0  None
+  CTSTST.PROP_SHARE_COLL_PLATFORM_TYPES                  95,517          95,517            0  None
+  CTSTST.PROP_SHARE_COLL_USE_TYPES                    2,186,050       2,186,050            0  None
+  HFAQA(MYSQL).ACCOUNTS                                   2,688           2,688            0  None
+  HFAQA(MYSQL).AGREEMENT_DETAILS                        973,331         973,331            0  None
+  HFAQA(MYSQL).AGREEMENT_EXCLUSIONS                      47,157          47,157            0  None
+  HFAQA(MYSQL).AGREEMENTS                                   432             432            0  None
+  HFAQA(MYSQL).SOLICITATION_INVITEES                  6,378,018       6,378,018            0  None
+  HFAQA(MYSQL).SOLICITATIONS                                156             156            0  None
+  HFAQA(MYSQL).PFNIPRST                                       5               5            0  None
+  HFAQA(MYSQL).ADVANCES                                     744             744            0  None
+  HFAQA(MYSQL).COPYRIGHT_CONTROL_SHARES                     968             968            0  None
+  HFAQA(MYSQL).COPYRIGHT_CONTROL_SUMMARY                     14              14            0  None
+  HFAQA(MYSQL).ROYALTIES                                    112             112            0  None
+  HFAQA(MYSQL).INVOICE_CATEGORY_DETAILS                   3,448           3,448            0  None
+  HFAQA(MYSQL).INVOICE_DETAILS                            5,137           5,137            0  None
+  HFAQA(MYSQL).INVOICES                                     900             900            0  None
+  CDBDEV.WRITERS2PUBLISHERS                              27,256          27,256            0  None
+  CDBDEV.WRITERS                                        107,006         107,006            0  None
+  CDBDEV.SUBMISSIONS                                     75,773          75,773            0  None
+  CDBDEV.RIGHTSHOLDER_MAINTENANCE                         1,487           1,487            0  None
+  CDBDEV.RIGHTSHOLDERS                                   10,820          10,820            0  None
+  CDBDEV.RECORDINGS                                      49,711          49,711            0  None
+  CDBDEV.PUBLISHERS                                     134,053         134,053            0  None
+  CDBDEV.ALTERNATIVE_TITLES                              30,874          30,874            0  None
+  CDBDEV.MC_AGREEMENTS                                      432             432            0  None
+  CDBDEV.MC_ACCOUNTS                                      2,688           2,688            0  None
+  CDBDEV.MC_AGREEMENT_EXCLUSIONS                         47,157          47,157            0  None
+  CDBDEV.MC_AGREEMENT_DETAILS                           973,331         973,331            0  None
+  CDBDEV.HFA_AGREEMENTS                                     393             393            0  None
+  CDBDEV.HFA_AGREEMENT_DETAILS                          628,236         628,236            0  None
+  CDBDEV.HFA_AGREEMENT_EXCLUSIONS                        30,911          30,911            0  None
+  CDBDEV.PFNIPRST                                             5               5            0  None
+  CDBDEV.RIGHTSHOLDERS                                    2,400           2,400            0  None
+  CDBPRD.MYSQL_PUBINFO                                1,516,003       1,516,003            0  None
+  CDBPRD.MYSQL_ADDRESS_HOLDS                          1,118,014       1,118,014            0  None
+  CDBPRD.MYSQL_MEMO_SONG_DETAILS                        337,650         337,650            0  None
+  CDBPRD.MYSQL_MEMOS                                    759,671         759,671            0  None
+  CDBPRD.MYSQL_PUBLISHER_NAME_ADDRESS                 1,601,682       1,601,682            0  None
+  CDBPRD.MYSQL_SONG_RESOLUTION                        1,337,353       1,337,353            0  None
+  CDBPRD.MYSQL_SONGS_AKA_TITLES                       3,154,229       3,154,229            0  None
+  CDBPRD.MYSQL_WRITERS_ROLLUP                        58,205,453      58,205,453            0  None
+  CDBPRD.MYSQL_WRITERS                               89,018,584      89,018,584            0  None
+  CDBPRD.MYSQL_CATALOG_RELATE                         2,610,213       2,610,213            0  None
+  CDBPRD.ARTPAYDTL                                       23,390          23,390            0  None
+  CDBPRD.ARTADVBAL                                        5,411           5,411            0  None
+  CDBPRD.ARTBALFOR                                          284             284            0  None
+  CDBPRD.PFDEALDTL                                        1,083           1,083            0  None
+  CDBPRD.MYSQL_SPLITS                                78,840,977      78,840,977            0  None
+  HFAPRD(MYSQL).ACCOUNTS                                  2,697           2,697            0  None
+  HFAPRD(MYSQL).AGREEMENT_DETAILS                     1,217,476       1,217,476            0  None
+  HFAPRD(MYSQL).AGREEMENT_EXCLUSIONS                     66,438          66,438            0  None
+  HFAPRD(MYSQL).AGREEMENTS                                  453             453            0  None
+  HFAPRD(MYSQL).SOLICITATION_INVITEES                29,881,589      29,881,589            0  None
+  HFAPRD(MYSQL).SOLICITATIONS                               214             214            0  None
+  HFAPRD(MYSQL).ADVANCE_TRANSACTIONS                138,756,752     138,756,752            0  None
+  HFAPRD(MYSQL).ADVANCES                                 24,283          24,283            0  None
+  HFAPRD(MYSQL).COPYRIGHT_CONTROL_SHARES                    589             589            0  None
+  HFAPRD(MYSQL).COPYRIGHT_CONTROL_SUMMARY                22,791          22,791            0  None
+  HFAPRD(MYSQL).ROYALTIES                           283,480,929     283,480,929            0  None
+  HFAPRD(MYSQL).INVOICE_CATEGORY_DETAILS                  3,057           3,057            0  None
+  HFAPRD(MYSQL).INVOICE_DETAILS                          14,143          14,143            0  None
+  HFAPRD(MYSQL).INVOICES                                  4,199           4,199            0  None
+  CDBPRD.MC_LICENSES                                394,728,938     394,728,938            0  None
+  CDBPRD.MC_LICENSE_UPC                             331,575,579     331,575,579            0  None
+  CDBPRD.MC_LICENSE_PUBLISHERS                      676,582,652     676,582,652            0  None
+  CDBPRD.MC_LICENSE_CATALOGS                        429,078,416     429,078,416            0  None
+  CDBPRD.MC_LICENSE_HELP_TEXT                        54,642,378      54,642,378            0  None
+  CDBPRD.MC_LICENSE_EXT_INFO                        389,231,665     389,231,665            0  None
+  CDBPRD.MC_LICENSE_SPECIAL_PARAMETERS              501,462,909     501,462,909            0  None
+  CDBPRD.WRITERS2PUBLISHERS                           2,292,905       2,292,905            0  None
+  CDBPRD.WRITERS                                     20,684,142      20,684,142            0  None
+  CDBPRD.SUBMISSIONS                                 13,616,235      13,616,235            0  None
+  CDBPRD.RIGHTSHOLDER_MAINTENANCE                        19,075          19,075            0  None
+  CDBPRD.RIGHTSHOLDERS                                   96,617          96,617            0  None
+  CDBPRD.RECORDINGS                                   6,845,626       6,845,626            0  None
+  CDBPRD.PUBLISHERS                                  17,942,832      17,942,832            0  None
+  CDBPRD.ALTERNATIVE_TITLES                             936,375         936,375            0  None
+  CDBPRD.MC_ACCOUNTS                                      2,697           2,697            0  None
+  CDBPRD.MC_AGREEMENTS                                      453             453            0  None
+  CDBPRD.MC_AGREEMENT_EXCLUSIONS                         66,438          66,438            0  None
+  CDBPRD.MC_AGREEMENT_DETAILS                         1,217,476       1,217,476            0  None
+
+Action Required:
+  🔴 Investigate NOT-SYNC streams immediately!
+     → CTS-PRD-TO-CDB-PRD
+     → CDB-PRD-TO-HFA-PRD
+     → CDBPRD-TO-HFAPRD(MYSQL-10.24.20.90)-TO
+
+--------------------------------------------------
+NOT-SYNC Details (Critical):
+--------------------------------------------------
+1. FW: NOT SYNC:CTS-PRD-TO-CDB-PRD-GG-COUNT-Check-Status  - 08-Jun-2026 
+   -> APCTS.PROP_GROUP_PROPS  |  gap: 4
+   -> APCTS.PROP_AKAS  |  gap: 11
+   -> APCTS.PROP_PROPERTIES  |  gap: 40
+   -> APCTS.PROP_SONGS  |  gap: 11
+   -> APCTS.PROP_SHARE_COLLECTORS  |  gap: 398
+   -> APCTS.SPI_SHARE_OWNER_XREF  |  gap: 1
+   -> APCTS.PROP_NOTES  |  gap: 39
+   -> APCTS.PROP_SHARE_COLL_TERRITORIES  |  gap: 4,990
+
+2. FW: NOT SYNC:CDB-PRD-TO-HFA-PRD-GG-COUNT-Check-Status  - 08-Jun-2026 
+   -> REPLICATION_RO.PROP_AKAS  |  gap: 22
+   -> REPLICATION_RO.PROP_PROPERTIES  |  gap: 56
+   -> REPLICATION_RO.PROP_SHARE_COLLECTORS  |  gap: 628
+   -> REPLICATION_RO.PROP_SHARE_COLL_TERRITORIES  |  gap: 30
+   -> REPLICATION_RO.PROP_SONGS  |  gap: 6
+   -> REPLICATION_RO.PROP_NOTES  |  gap: 13
+   -> REPLICATION_RO.SPI_PROPERTY_XREF  |  gap: 162
+
+3. FW: CDBPRD-TO-HFAPRD(MYSQL-10.24.20.90)-TO-GG-COUNT-Check-Status -08-Jun-2026
+   -> CDBPRD.MYSQL_SONGS  |  gap: 3,086
+

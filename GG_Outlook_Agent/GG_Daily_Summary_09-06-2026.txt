@@ -1,0 +1,32 @@
+=================================================================
+  📊 GoldenGate Replication – Daily AI Summary Report
+=================================================================
+  Date Range    : 2026-06-08 00:00  →  2026-06-08 23:59 (UTC)
+  Emails Scanned: 0
+  Folder        : GG_Mails
+  Generated At  : 2026-06-09 15:46
+=================================================================
+
+📊 GoldenGate (GG_Mails) – Daily AI Summary (09-06-2026)
+
+GG Daily Health Summary Overall Status:
+
+1.	Total GG_Mails : 0
+2.	SYNC           : 0 ✅
+3.	NOT-SYNC       : 0 ⚠️
+4.	GG-COUNT-Check-Status:
+		- Sync Count     : 0
+		- Not-Sync Count : 0
+
+✅ 🟢 SYNC – Healthy Replication
+  • (no SYNC streams found)
+
+✔️  All tables are in sync (no differences reported)
+
+Action Required:
+  ✅ No action required. All streams healthy.
+
+--------------------------------------------------
+NOT-SYNC Details (Critical):
+--------------------------------------------------
+   ✅ No NOT-SYNC issues found.

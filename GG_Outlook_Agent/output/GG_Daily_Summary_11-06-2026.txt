@@ -1,0 +1,521 @@
+=================================================================
+  📊 GoldenGate Replication – Daily AI Summary Report
+=================================================================
+  Date Range    : 2026-06-11 00:00  →  2026-06-11 23:59 (UTC)
+  Emails Scanned: 24
+  Folder        : GG_Mails
+  Generated At  : 2026-06-11 14:52
+=================================================================
+
+📊 GoldenGate (GG_Mails) – Daily AI Summary (11-06-2026)
+
+GG Daily Health Summary Overall Status:
+
+1.	Total GG_Mails : 24
+2.	SYNC           : 14 ✅
+3.	NOT-SYNC       : 9 ⚠️
+4.	GG-COUNT-Check-Status:
+		- Sync Count     : 14
+		- Not-Sync Count : 9
+
+Multiple streams out of sync:
+  • CDB-PRD-TO-MLCPTL-PRD
+  • CDB-DEV-TO-MSSPRC-QA
+  • CDB-DEV-TO-MLCPTL-QA
+  • CTS-PRD-TO-CDB-PRD
+  • CDB-DEV-TO-HFA-TST
+  • CTS-TST-TO-CDB-DEV
+  • CDB-PRD-TO-HFA-PRD
+  • CDBPRD-TO-HFAPRD(MYSQL-10.24.20.90)-TO
+  • CDB-PRD-TO-CTS-PRD
+
+✅ 🟢 SYNC – Healthy Replication
+  • CDBPRD → MLCPTLPRD ✅
+  • MLCPTLPRD → CDBPRD ✅
+  • MLCPTLQA → CDBDEV ✅
+  • CDBPRD → HUBPRD ✅
+  • HUBQA → CDBDEV ✅
+  • CDBPRD → MSSPRCPRD ✅
+  • CDBDEV → MSSPRCQA ✅
+  • CDBDEV → HUBQA ✅
+  • CDBDEV → MLCPTLQA ✅
+  • HFAQA(MYSQL) → CDBDEV ✅
+  • CDBDEV → CTSTST ✅
+  • CDBPRD → HFAPRD(MYSQL10.24.20.90)TO ✅
+  • CDBPRD → CTSPRD ✅
+  • HFAPRD(MYSQL) → CDBPRD ✅
+
+Action Required:
+  🔴 Investigate NOT-SYNC streams immediately!
+     → CDB-PRD-TO-MLCPTL-PRD
+     → CDB-DEV-TO-MSSPRC-QA
+     → CDB-DEV-TO-MLCPTL-QA
+     → CTS-PRD-TO-CDB-PRD
+     → CDB-DEV-TO-HFA-TST
+     → CTS-TST-TO-CDB-DEV
+     → CDB-PRD-TO-HFA-PRD
+     → CDBPRD-TO-HFAPRD(MYSQL-10.24.20.90)-TO
+     → CDB-PRD-TO-CTS-PRD
+
+=================================================================
+
+📋 DETAILED REPORT PER EMAIL
+=================================================================
+
+1. CDB-PRD-TO-MLCPTL-PRD-GG-COUNT-Check-Status  [⚠️  NOT-SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     AFF_HIERARCHY_MLC                             1,555,853      1,555,853            0  None
+  2     AFF_HIERARCHY_RIGHT_TYPES_MLC                 3,381,539      3,381,539            0  None
+  3     AFF_INTERESTED_PARTIES                        7,711,899      7,711,899            0  None
+  4     AFF_INTERESTED_PARTIES_ARCH                     494,540        494,540            0  None
+  5     AFF_IP_ADDRESSES                                 97,302         97,302            0  None
+  6     AFF_IP_ATTRIBUTES                                 8,369          8,369            0  None
+  7     AFF_IP_CONTACT_POINTS_MLC_MV                    186,083        186,083            0  None
+  8     AFF_IP_CONTACT_RELATIONSHIP                      96,343         96,788         -445  Difference
+  9     AFF_IP_CONTACTS                                  96,799         96,805           -6  Difference
+  10    AFF_IP_CONTACT_TYPES                                 57             57            0  None
+  11    AFF_IP_NAMES                                 14,750,308     14,750,308            0  None
+  12    AFF_IP_PAYEES                                   882,361        882,361            0  None
+  13    AFF_MA_TERRITORIES                            1,276,931      1,276,931            0  None
+  14    AFF_MEMBERSHIP_AGREEMENTS                       183,473        183,473            0  None
+  15    AFF_NAME_TYPES                                       17             17            0  None
+  16    AFF_PARTY_XREF                                  967,924        967,924            0  None
+  17    AFF_ROLES                                            15             15            0  None
+  18    AFF_SOCIETIES                                       376            376            0  None
+  19    MC_AGREEMENT_DETAILS                             14,042         14,043           -1  Difference
+  20    MC_MERGE_MLC                                  1,332,728      1,332,728            0  None
+  21    MLC_HIERARCHY_EXCEPTIONS                              0              0            0  None
+  22    MLC_IP_PAYEES                                   698,764        698,764            0  None
+  23    MLC_LOOKUPS                                          20             20            0  None
+  24    MLC_OC_DISPUTE_DETAILS                          210,727        210,727            0  None
+  25    MLC_OC_DISPUTE_HEADER                           110,542        110,542            0  None
+  26    MLC_OC_DISPUTE_TOP_PUB_DTL                      621,891        621,891            0  None
+  27    MLC_SHARE_HOLD_EXCEPTIONS                             0              0            0  None
+  28    MLC_SUBMITTER_VIEW_HEADER                    57,870,939     57,870,939            0  None
+  29    MLC_SV_PROP_ADM_PUBLISHERS                   29,605,307     29,605,307            0  None
+  30    MLC_SV_PROP_AKAS                              5,094,918      5,094,918            0  None
+  31    MLC_SV_PROP_IP_RELATIONS                     47,796,892     47,796,892            0  None
+  32    MLC_SV_PROP_ORG_PUBLISHERS                   63,221,688     63,221,688            0  None
+  33    MLC_SV_PROP_PROPERTIES                       57,870,939     57,870,939            0  None
+  34    MLC_SV_PROP_RECORDINGS                       15,500,744     15,500,744            0  None
+  35    MLC_SV_PROP_WRITERS                          96,471,994     96,471,994            0  None
+  36    MLC_TRANSACTION_VIEW_DETAILS                328,976,863    328,976,863            0  None
+  37    MLC_TRANSACTION_VIEW_HEADER                  69,652,283     69,652,283            0  None
+  38    PROP_AKAS_MLC                               127,464,400    127,464,400            0  None
+  39    PROP_AKA_TYPES                                       34             34            0  None
+  40    PROP_COLLECTION_RECORDS_MLC                  96,346,647     96,346,647            0  None
+  41    PROP_COLLECTIONS_MLC                         62,343,249     62,343,249            0  None
+  42    PROP_IP_RELATIONS_MLC                        85,065,577     85,065,577            0  None
+  43    PROP_LOOKUPS                                        714            714            0  None
+  44    PROP_MLC_STAT_TERMINATIONS_MLC                    7,588          7,588            0  None
+  45    PROP_PERFORMERS_MLC                          54,086,806     54,086,806            0  None
+  46    PROP_PROPERTIES_MLC                         256,417,663    256,417,663            0  None
+  47    PROP_PROPERTIES_VERSIONS_MLC                    260,578        260,578            0  None
+  48    PROP_PROPERTY_TYPES                                   5              5            0  None
+  49    PROP_RECORDINGS_MLC                         120,266,236    120,266,236            0  None
+  50    PROP_SHARE_ADMINS_MLC                       203,039,844    203,039,844            0  None
+  51    PROP_SHARE_ADMIN_TERR_MLC                   249,876,668    249,876,668            0  None
+  52    PROP_SHARE_COLLECTORS_MLC                   201,656,987    447,130,772 -245,473,785  Difference
+  53    PROP_SHARE_COLL_TERR_MLC                    804,681,539    804,681,539            0  None
+  54    PROP_SONGS_MLC                              136,428,570    136,428,570            0  None
+  55    PROP_SOURCES                                     46,886         46,886            0  None
+  56    SPI_PROPERTY_XREF                            74,221,581     74,221,581            0  None
+  57    SPI_SHARE_OWNER_XREF_MLC                     10,268,180     10,268,180            0  None
+  58    SPI_TRANSACTION_STATUS                       79,873,502     79,873,502            0  None
+
+2. MLCPTL-PRD-TO-CDB-PRD-GG-COUNT-Check-Status  [✅ SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     ALTERNATIVE_TITLES                              938,109        938,109            0  None
+  2     OVERCLAIM_RELINQUISHMENTS                        15,886         15,886            0  None
+  3     PUBLISHERS                                   17,967,436     17,967,436            0  None
+  4     RECORDINGS                                    6,858,664      6,858,664            0  None
+  5     RIGHTSHOLDER_MAINTENANCE                         19,109         19,109            0  None
+  6     RIGHTSHOLDERS                                    96,923         96,923            0  None
+  7     RIGHTSHOLDERS2USERS                              99,715         99,715            0  None
+  8     SUBMISSIONS                                  13,632,779     13,632,779            0  None
+  9     WRITERS                                      20,708,768     20,708,768            0  None
+  10    WRITERS2PUBLISHERS                            2,298,622      2,298,622            0  None
+
+3. MLCPTL-QA-TO-CDB-DEV-GG-COUNT-Check-Status  [✅ SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     ALTERNATIVE_TITLES                               30,923         30,923            0  None
+  2     OVERCLAIM_MEMBERS_VW_HFA_CACHE                      488            488            0  None
+  3     OVERCLAIM_RELINQUISHMENTS                         1,130          1,130            0  None
+  4     PUBLISHERS                                      134,199        134,199            0  None
+  5     RECORDINGS                                       49,747         49,747            0  None
+  6     RIGHTSHOLDER_MAINTENANCE                          1,492          1,492            0  None
+  7     RIGHTSHOLDERS                                    10,837         10,837            0  None
+  8     RIGHTSHOLDERS2USERS                               2,403          2,403            0  None
+  9     SUBMISSIONS                                      75,880         75,880            0  None
+  10    WRITERS                                         107,111        107,111            0  None
+  11    WRITERS2PUBLISHERS                               27,331         27,331            0  None
+
+4. CDB-PRD-TO-HUB-PRD-GG-COUNT-Check-Status  [✅ SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     HFA_COMPOSITIONS                             58,323,663     58,323,663            0  None
+  2     HFA_PARTIES                                   7,711,899      7,711,899            0  None
+  3     HFA_PARTY_HIERARCHIES                           697,447        697,447            0  None
+
+5. HUB-QA-TO-CDB-DEV-GG-COUNT-Check-Status  [✅ SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     AGREEMENT_DETAILS                               628,236        628,236            0  None
+  2     AGREEMENT_EXCLUSIONS                             30,911         30,911            0  None
+  3     AGREEMENTS                                          394            394            0  None
+
+6. CDB-PRD-TO-MSSPRC-PRD-GG-COUNT-Check-Status  [✅ SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     MSG_ADDRESS_TYPES                                     2              2            0  None
+  2     MSG_AFF_LOOKUPS                                     313            313            0  None
+  3     MSG_COMPOSITION_AKAS                         19,908,612     19,908,612            0  None
+  4     MSG_COMPOSITION_CONTROL                               0              0            0  None
+  5     MSG_COMPOSITION_HOLDS                                 0              0            0  None
+  6     MSG_COMPOSITION_IP_RELATIONS                  4,182,905      4,182,905            0  None
+  7     MSG_COMPOSITION_MERGES                        1,332,728      1,332,728            0  None
+  8     MSG_COMPOSITION_NOTES                        86,250,129     86,250,129            0  None
+  9     MSG_COMPOSITION_RECORDINGS                   56,577,620     56,577,620            0  None
+  10    MSG_COMPOSITIONS                             58,438,894     58,438,894            0  None
+  11    MSG_COMPOSITION_SONG_CODES                            0              0            0  None
+  12    MSG_COMPOSITION_VERSIONS                        260,578        260,578            0  None
+  13    MSG_CONTACT_TYPES                                    10             10            0  None
+  14    MSG_HIERARCHIES                                  36,001         36,001            0  None
+  15    MSG_HIERARCHY_SONG_COUNTS                        25,459         25,459            0  None
+  16    MSG_HOLD_TYPES                                       22             22            0  None
+  17    MSG_PARTIES                                   7,711,899      7,711,899            0  None
+  18    MSG_PARTY_ADDRESSES                                   2              2            0  None
+  19    MSG_PARTY_AGREEMENTS                             27,558         27,558            0  None
+  20    MSG_PARTY_AKAS                                8,568,883      8,568,883            0  None
+  21    MSG_PARTY_CODES                                   6,524          6,524            0  None
+  22    MSG_PARTY_CONTACT_POINTS                              0              0            0  None
+  23    MSG_PARTY_CONTACTS                                    0              0            0  None
+  24    MSG_PARTY_HIERARCHIES                            36,001         36,001            0  None
+  25    MSG_PARTY_HOLDS                                       2              2            0  None
+  26    MSG_PARTY_MEMBERSHIPS                            59,655         59,655            0  None
+  27    MSG_PARTY_MERGES                                966,341        966,341            0  None
+  28    MSG_PARTY_NOTES                               1,732,192      1,732,192            0  None
+  29    MSG_SHARES                                   26,240,321     26,240,321            0  None
+
+7. CDB-DEV-TO-MSSPRC-QA-GG-COUNT-Check-Status  [⚠️  NOT-SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     MSG_ADDRESS_TYPES                                     2              2            0  None
+  2     MSG_AFF_LOOKUPS                                     313            319           -6  Difference
+  3     MSG_COMPOSITION_AKAS                          4,607,095      4,607,095            0  None
+  4     MSG_COMPOSITION_CONTROL                              34             37           -3  Difference
+  5     MSG_COMPOSITION_HOLDS                                16             16            0  None
+  6     MSG_COMPOSITION_IP_RELATIONS                  1,325,342      1,325,342            0  None
+  7     MSG_COMPOSITION_MERGES                          166,480        166,480            0  None
+  8     MSG_COMPOSITION_NOTES                        34,812,776     34,812,776            0  None
+  9     MSG_COMPOSITION_RECORDINGS                   25,286,946     25,286,946            0  None
+  10    MSG_COMPOSITIONS                             15,855,414     15,855,414            0  None
+  11    MSG_COMPOSITION_SONG_CODES                      500,428        500,428            0  None
+  12    MSG_COMPOSITION_VERSIONS                         12,666         12,666            0  None
+  13    MSG_CONTACT_TYPES                                    10             10            0  None
+  14    MSG_HIERARCHIES                                  15,553         15,553            0  None
+  15    MSG_HIERARCHY_SONG_COUNTS                         5,914          5,914            0  None
+  16    MSG_HOLD_TYPES                                       22             22            0  None
+  17    MSG_PARTIES                                   4,036,846      4,036,846            0  None
+  18    MSG_PARTY_ADDRESSES                                  24             24            0  None
+  19    MSG_PARTY_AGREEMENTS                              5,025          5,025            0  None
+  20    MSG_PARTY_AKAS                                4,385,807      4,385,807            0  None
+  21    MSG_PARTY_CODES                                   5,006          5,006            0  None
+  22    MSG_PARTY_HIERARCHIES                            15,562         51,774      -36,212  Difference
+  23    MSG_PARTY_HOLDS                                   6,491          6,491            0  None
+  24    MSG_PARTY_MEMBERSHIPS                            23,041         23,041            0  None
+  25    MSG_PARTY_MERGES                                489,782        489,782            0  None
+  26    MSG_PARTY_NOTES                               1,089,359      1,089,359            0  None
+  27    MSG_SHARES                                    4,160,253      4,160,253            0  None
+
+8. CDB-DEV-TO-HUB-QA-GG-COUNT-Check-Status  [✅ SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     HFA_COMPOSITIONS                             15,853,305     15,853,305            0  None
+  2     HFA_PARTIES                                   4,036,846      4,036,846            0  None
+  3     HFA_PARTY_HIERARCHIES                           359,219        359,219            0  None
+
+9. CDB-DEV-TO-MLCPTL-QA-GG-COUNT-Check-Status  [⚠️  NOT-SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     AFF_HIERARCHY_MLC                               811,403        811,403            0  None
+  2     AFF_HIERARCHY_RIGHT_TYPES_MLC                 1,747,148      1,747,148            0  None
+  3     AFF_INTERESTED_PARTIES                        4,036,846      4,036,846            0  None
+  4     AFF_INTERESTED_PARTIES_ARCH                      79,020         79,020            0  None
+  5     AFF_IP_ADDRESSES                                    837            837            0  None
+  6     AFF_IP_ATTRIBUTES                                    52             52            0  None
+  7     AFF_IP_CONTACT_POINTS_MLC_MV                      1,984          1,984            0  None
+  8     AFF_IP_CONTACT_RELATIONSHIP                         808            808            0  None
+  9     AFF_IP_CONTACTS                                   1,705          1,706           -1  Difference
+  10    AFF_IP_CONTACT_TYPES                                 59             59            0  None
+  11    AFF_IP_NAMES                                  6,343,325      6,343,325            0  None
+  12    AFF_IP_PAYEES                                   410,922        410,922            0  None
+  13    AFF_MA_TERRITORIES                            1,199,029      1,199,029            0  None
+  14    AFF_MEMBERSHIP_AGREEMENTS                       185,170        185,172           -2  Difference
+  15    AFF_NAME_TYPES                                       18             18            0  None
+  16    AFF_PARTY_XREF                                  491,624        491,624            0  None
+  17    AFF_ROLES                                            15             15            0  None
+  18    AFF_SOCIETIES                                       376            376            0  None
+  19    MC_AGREEMENT_DETAILS                             10,072         10,072            0  None
+  20    MC_MERGE_MLC                                    166,480        166,480            0  None
+  21    MLC_HIERARCHY_EXCEPTIONS                             30             30            0  None
+  22    MLC_IP_PAYEES                                   236,092        236,092            0  None
+  23    MLC_LOOKUPS                                          20             20            0  None
+  24    MLC_OC_DISPUTE_DETAILS                            5,626          5,626            0  None
+  25    MLC_OC_DISPUTE_HEADER                             3,511          3,511            0  None
+  26    MLC_OC_DISPUTE_TOP_PUB_DTL                       25,862         25,862            0  None
+  27    MLC_SHARE_HOLD_EXCEPTIONS                             1              1            0  None
+  28    MLC_SUBMITTER_VIEW_HEADER                    14,716,659     14,716,659            0  None
+  29    MLC_SV_PROP_ADM_PUBLISHERS                   10,072,685     10,072,685            0  None
+  30    MLC_SV_PROP_AKAS                                125,345        125,345            0  None
+  31    MLC_SV_PROP_IP_RELATIONS                     19,494,746     19,494,746            0  None
+  32    MLC_SV_PROP_ORG_PUBLISHERS                   16,512,100     16,512,100            0  None
+  33    MLC_SV_PROP_PROPERTIES                       14,716,657     14,716,657            0  None
+  34    MLC_SV_PROP_RECORDINGS                        1,374,421      1,374,421            0  None
+  35    MLC_SV_PROP_WRITERS                          25,873,095     25,873,095            0  None
+  36    MLC_TRANSACTION_VIEW_DETAILS                 19,748,231     19,748,231            0  None
+  37    MLC_TRANSACTION_VIEW_HEADER                   3,920,040      3,920,040            0  None
+  38    PROP_AKAS_MLC                                44,117,660     44,117,660            0  None
+  39    PROP_AKA_TYPES                                       37             37            0  None
+  40    PROP_COLLECTION_RECORDS_MLC                  39,764,123     39,764,123            0  None
+  41    PROP_COLLECTIONS_MLC                         34,276,506     34,276,506            0  None
+  42    PROP_IP_RELATIONS_MLC                        26,652,490     26,652,490            0  None
+  43    PROP_LOOKUPS                                        717            717            0  None
+  44    PROP_MLC_STAT_TERMINATIONS_MLC                    2,488          2,488            0  None
+  45    PROP_PERFORMERS_MLC                          26,740,289     26,740,289            0  None
+  46    PROP_PROPERTIES_MLC                          88,618,145     88,618,145            0  None
+  47    PROP_PROPERTIES_VERSIONS_MLC                     12,666         12,666            0  None
+  48    PROP_PROPERTY_TYPES                                   5              5            0  None
+  49    PROP_RECORDINGS_MLC                          45,082,812     45,082,812            0  None
+  50    PROP_SHARE_ADMINS_MLC                        67,326,612     67,326,612            0  None
+  51    PROP_SHARE_ADMIN_TERR_MLC                    83,303,807     83,303,807            0  None
+  52    PROP_SHARE_COLLECTORS_MLC                   102,817,963    102,817,963            0  None
+  53    PROP_SHARE_COLL_TERR_MLC                    307,296,927    307,296,927            0  None
+  54    PROP_SONGS_MLC                               43,413,233     43,413,233            0  None
+  55    PROP_SOURCES                                     46,928         46,928            0  None
+  56    SPI_PROPERTY_XREF_MLC                        17,582,368     17,582,368            0  None
+  57    SPI_SHARE_OWNER_XREF_MLC                      2,248,057      2,248,057            0  None
+  58    SPI_TRANSACTION_STATUS                        9,450,729      9,450,729            0  None
+
+10. CTS-PRD-TO-CDB-PRD-GG-COUNT-Check-Status  [⚠️  NOT-SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     APCTS.PROP_GROUP_PROPS                    1,316,581,422  1,316,581,416            6  Difference
+  2     APCTS.PROP_AKAS                             154,771,349    154,771,361          -12  Difference
+  3     APCTS.PROP_COLLECTION_RECORDS               106,223,442    106,223,447           -5  Difference
+  4     APCTS.PROP_PERFORMERS                        66,782,839     66,782,841           -2  Difference
+  5     APCTS.PROP_PROPERTIES                       313,167,174    313,167,228          -54  Difference
+  6     APCTS.PROP_RECORDINGS                       140,361,563    140,361,573          -10  Difference
+  7     APCTS.PROP_SONGS                            158,639,605    158,639,619          -14  Difference
+  8     APCTS.PROP_SHARE_COLLECTORS                 980,223,842    980,224,083         -241  Difference
+  9     APCTS.PROP_NOTES                            166,340,915    166,340,925          -10  Difference
+  10    APCTS.PROP_SHARE_COLL_TERRITORIES         1,600,156,785  1,600,162,706       -5,921  Difference
+
+11. CDB-DEV-TO-HFA-TST-GG-COUNT-Check-Status  [⚠️  NOT-SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     REPLICATION_RO.PROP_AKAS                     44,415,342     44,415,343           -1  Difference
+  2     REPLICATION_RO.PROP_SHARE_COLLECTORS        104,542,144    104,542,150           -6  Difference
+
+12. CTS-TST-TO-CDB-DEV-GG-COUNT-Check-Status  [⚠️  NOT-SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     APCTS.PROP_SHARE_COLLECTORS                 324,376,736    324,376,742           -6  Difference
+  2     APCTS.PROP_NOTES                             44,483,144     44,483,143            1  Difference
+
+13. HFAQA(MYSQL)-TO-CDBDEV-GG-COUNT-Check-Status  [✅ SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     ACCOUNTS                                          2,688          2,688            0  None
+  2     AGREEMENT_DETAILS                               973,331        973,331            0  None
+  3     AGREEMENT_EXCLUSIONS                             47,157         47,157            0  None
+  4     AGREEMENTS                                          432            432            0  None
+  5     SOLICITATION_INVITEES                         6,378,018      6,378,018            0  None
+  6     SOLICITATIONS                                       156            156            0  None
+  7     PFNIPRST                                              5              5            0  None
+  8     ADVANCES                                            744            744            0  None
+  9     COPYRIGHT_CONTROL_SHARES                            968            968            0  None
+  10    COPYRIGHT_CONTROL_SUMMARY                            14             14            0  None
+  11    ROYALTIES                                           112            112            0  None
+  12    INVOICE_CATEGORY_DETAILS                          3,448          3,448            0  None
+  13    INVOICE_DETAILS                                   5,137          5,137            0  None
+  14    INVOICES                                            900            900            0  None
+
+14. CDB-DEV-TO-CTS-TST-GG-COUNT-Check-Status  [✅ SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     WRITERS2PUBLISHERS                               27,309         27,309            0  None
+  2     WRITERS                                         107,082        107,082            0  None
+  3     SUBMISSIONS                                      75,848         75,848            0  None
+  4     RIGHTSHOLDER_MAINTENANCE                          1,491          1,491            0  None
+  5     RIGHTSHOLDERS                                    10,832         10,832            0  None
+  6     RECORDINGS                                       49,735         49,735            0  None
+  7     PUBLISHERS                                      134,157        134,157            0  None
+  8     ALTERNATIVE_TITLES                               30,907         30,907            0  None
+  9     MC_AGREEMENTS                                       432            432            0  None
+  10    MC_ACCOUNTS                                       2,688          2,688            0  None
+  11    MC_AGREEMENT_EXCLUSIONS                          47,157         47,157            0  None
+  12    MC_AGREEMENT_DETAILS                            973,331        973,331            0  None
+  13    HFA_AGREEMENTS                                      394            394            0  None
+  14    HFA_AGREEMENT_DETAILS                           628,236        628,236            0  None
+  15    HFA_AGREEMENT_EXCLUSIONS                         30,911         30,911            0  None
+  16    PFNIPRST                                              5              5            0  None
+  17    RIGHTSHOLDERS                                     2,402          2,402            0  None
+
+15. CDB-PRD-TO-HFA-PRD-GG-COUNT-Check-Status  [⚠️  NOT-SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     REPLICATION_RO.PROP_AKAS                    137,065,377    137,065,410          -33  Difference
+  2     REPLICATION_RO.PROP_COLLECTION_RECORDS      106,215,932    106,215,933           -1  Difference
+  3     REPLICATION_RO.PROP_PERFORMERS               66,773,330     66,773,334           -4  Difference
+  4     REPLICATION_RO.PROP_PROPERTIES              313,107,796    313,107,926         -130  Difference
+  5     REPLICATION_RO.PROP_RECORDINGS              140,340,674    140,340,691          -17  Difference
+  6     REPLICATION_RO.PROP_SHARE_COLLECTORS        528,196,878    528,205,281       -8,403  Difference
+  7     REPLICATION_RO.PROP_SHARE_COLL_TERRITORIES  1,600,044,642  1,600,044,938         -296  Difference
+  8     REPLICATION_RO.PROP_SONGS                   158,616,078    158,616,088          -10  Difference
+  9     REPLICATION_RO.PROP_GROUP_PROPS           1,316,548,073  1,316,550,998       -2,925  Difference
+  10    REPLICATION_RO.PROP_NOTES                   155,640,140    155,640,155          -15  Difference
+  11    REPLICATION_RO.AFF_IP_CONTACTS                5,751,072      5,751,070            2  Difference
+
+16. CDBPRD-TO-HFAPRD(MYSQL-10.24.20.90)-TO-GG-COUNT-Check-Status  [⚠️  NOT-SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     MYSQL_PUBINFO                                 1,516,495      1,516,495            0  None
+  2     MYSQL_ADDRESS_HOLDS                           1,118,416      1,118,416            0  None
+  3     MYSQL_MEMO_SONG_DETAILS                         337,731        337,731            0  None
+  4     MYSQL_MEMOS                                     760,677        760,677            0  None
+  5     MYSQL_PUBLISHER_NAME_ADDRESS                  1,602,174      1,602,174            0  None
+  6     MYSQL_SONG_RESOLUTION                         1,337,609      1,337,609            0  None
+  7     MYSQL_SONGS_AKA_TITLES                        3,154,291      3,154,291            0  None
+  8     MYSQL_SONGS                                  58,366,057     58,368,961       -2,904  Difference
+  9     MYSQL_WRITERS_ROLLUP                         58,351,062     58,351,062            0  None
+  10    MYSQL_WRITERS                                89,286,228     89,286,228            0  None
+  11    MYSQL_CATALOG_RELATE                          2,610,786      2,610,786            0  None
+  12    ARTPAYDTL                                        23,390         23,390            0  None
+  13    ARTADVBAL                                         5,411          5,411            0  None
+  14    ARTBALFOR                                           284            284            0  None
+  15    PFDEALDTL                                         1,083          1,083            0  None
+  16    MYSQL_SPLITS                                 79,119,137     79,119,137            0  None
+
+17. CDB-PRD-TO-CTS-PRD-GG-COUNT-Check-Status  [⚠️  NOT-SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     MC_LICENSES                                 394,733,728    394,733,728            0  None
+  2     MC_LICENSE_UPC                              331,580,269    331,580,269            0  None
+  3     MC_LICENSE_PUBLISHERS                       676,592,781    676,592,781            0  None
+  4     MC_LICENSE_CATALOGS                         429,083,275    429,083,275            0  None
+  5     MC_LICENSE_HELP_TEXT                         54,642,378     54,642,378            0  None
+  6     MC_LICENSE_EXT_INFO                         389,236,404    389,236,404            0  None
+  7     MC_LICENSE_SPECIAL_PARAMETERS               501,467,415    501,467,415            0  None
+  8     WRITERS2PUBLISHERS                            2,298,213      2,298,214           -1  Difference
+  9     WRITERS                                      20,705,612     20,705,613           -1  Difference
+  10    SUBMISSIONS                                  13,629,971     13,629,972           -1  Difference
+  11    RIGHTSHOLDER_MAINTENANCE                         19,106         19,106            0  None
+  12    RIGHTSHOLDERS                                    96,887         96,887            0  None
+  13    RECORDINGS                                    6,856,596      6,856,596            0  None
+  14    PUBLISHERS                                   17,964,425     17,964,427           -2  Difference
+  15    ALTERNATIVE_TITLES                              938,034        938,034            0  None
+  16    MC_ACCOUNTS                                       2,697          2,697            0  None
+  17    MC_AGREEMENTS                                       453            453            0  None
+  18    MC_AGREEMENT_EXCLUSIONS                          66,438         66,438            0  None
+  19    MC_AGREEMENT_DETAILS                          1,217,518      1,217,518            0  None
+
+18. HFAPRD(MYSQL)-TO-CDBPRD-GG-COUNT-Check-Status  [✅ SYNC]
+-----------------------------------------------------------------
+  S.NO  TABLE_NAME                                 SOURCE COUNT   TARGET COUNT   DIFFERENCE  REMARK
+  -------------------------------------------------------------------------------------------------
+  1     ACCOUNTS                                          2,697          2,697            0  None
+  2     AGREEMENT_DETAILS                             1,217,518      1,217,518            0  None
+  3     AGREEMENT_EXCLUSIONS                             66,438         66,438            0  None
+  4     AGREEMENTS                                          453            453            0  None
+  5     SOLICITATION_INVITEES                        29,883,713     29,883,713            0  None
+  6     SOLICITATIONS                                       214            214            0  None
+  7     ADVANCE_TRANSACTIONS                        138,756,752    138,756,752            0  None
+  8     ADVANCES                                         24,283         24,283            0  None
+  9     COPYRIGHT_CONTROL_SHARES                            589            589            0  None
+  10    COPYRIGHT_CONTROL_SUMMARY                        22,791         22,791            0  None
+  11    ROYALTIES                                   283,480,929    283,480,929            0  None
+  12    INVOICE_CATEGORY_DETAILS                          3,057          3,057            0  None
+  13    INVOICE_DETAILS                                  14,143         14,143            0  None
+  14    INVOICES                                          4,199          4,199            0  None
+
+=================================================================
+🚨 NOT-SYNC Details (Critical):
+=================================================================
+1. FW: CDB-PRD-TO-MLCPTL-PRD-GG-COUNT-Check-Status - 11-Jun-2026
+   -> AFF_IP_CONTACT_RELATIONSHIP  |  source - target = -445
+   -> AFF_IP_CONTACTS  |  source - target = -6
+   -> MC_AGREEMENT_DETAILS  |  source - target = -1
+   -> PROP_SHARE_COLLECTORS_MLC  |  source - target = -245,473,785
+
+2. FW: CDB-DEV-TO-MSSPRC-QA-GG-COUNT-Check-Status - 11-Jun-2026
+   -> MSG_AFF_LOOKUPS  |  source - target = -6
+   -> MSG_COMPOSITION_CONTROL  |  source - target = -3
+   -> MSG_PARTY_HIERARCHIES  |  source - target = -36,212
+
+3. FW: CDB-DEV-TO-MLCPTL-QA-GG-COUNT-Check-Status - 11-Jun-2026
+   -> AFF_IP_CONTACTS  |  source - target = -1
+   -> AFF_MEMBERSHIP_AGREEMENTS  |  source - target = -2
+
+4. FW: NOT SYNC:CTS-PRD-TO-CDB-PRD-GG-COUNT-Check-Status  - 10-Jun-2026 
+   -> APCTS.PROP_GROUP_PROPS  |  source - target = 6
+   -> APCTS.PROP_AKAS  |  source - target = -12
+   -> APCTS.PROP_COLLECTION_RECORDS  |  source - target = -5
+   -> APCTS.PROP_PERFORMERS  |  source - target = -2
+   -> APCTS.PROP_PROPERTIES  |  source - target = -54
+   -> APCTS.PROP_RECORDINGS  |  source - target = -10
+   -> APCTS.PROP_SONGS  |  source - target = -14
+   -> APCTS.PROP_SHARE_COLLECTORS  |  source - target = -241
+   -> APCTS.PROP_NOTES  |  source - target = -10
+   -> APCTS.PROP_SHARE_COLL_TERRITORIES  |  source - target = -5,921
+
+5. FW: NOT SYNC:CDB-DEV-TO-HFA-TST-GG-COUNT-Check-Status  - 10-Jun-2026 
+   -> REPLICATION_RO.PROP_AKAS  |  source - target = -1
+   -> REPLICATION_RO.PROP_SHARE_COLLECTORS  |  source - target = -6
+
+6. FW: NOT SYNC:CTS-TST-TO-CDB-DEV-GG-COUNT-Check-Status  - 10-Jun-2026 
+   -> APCTS.PROP_SHARE_COLLECTORS  |  source - target = -6
+   -> APCTS.PROP_NOTES  |  source - target = 1
+
+7. FW: NOT SYNC:CDB-PRD-TO-HFA-PRD-GG-COUNT-Check-Status  - 10-Jun-2026 
+   -> REPLICATION_RO.PROP_AKAS  |  source - target = -33
+   -> REPLICATION_RO.PROP_COLLECTION_RECORDS  |  source - target = -1
+   -> REPLICATION_RO.PROP_PERFORMERS  |  source - target = -4
+   -> REPLICATION_RO.PROP_PROPERTIES  |  source - target = -130
+   -> REPLICATION_RO.PROP_RECORDINGS  |  source - target = -17
+   -> REPLICATION_RO.PROP_SHARE_COLLECTORS  |  source - target = -8,403
+   -> REPLICATION_RO.PROP_SHARE_COLL_TERRITORIES  |  source - target = -296
+   -> REPLICATION_RO.PROP_SONGS  |  source - target = -10
+   -> REPLICATION_RO.PROP_GROUP_PROPS  |  source - target = -2,925
+   -> REPLICATION_RO.PROP_NOTES  |  source - target = -15
+   -> REPLICATION_RO.AFF_IP_CONTACTS  |  source - target = 2
+
+8. FW: CDBPRD-TO-HFAPRD(MYSQL-10.24.20.90)-TO-GG-COUNT-Check-Status -10-Jun-2026
+   -> MYSQL_SONGS  |  source - target = -2,904
+
+9. FW: CDB-PRD-TO-CTS-PRD-GG-COUNT-Check-Status  - 10-Jun-2026 
+   -> WRITERS2PUBLISHERS  |  source - target = -1
+   -> WRITERS  |  source - target = -1
+   -> SUBMISSIONS  |  source - target = -1
+   -> PUBLISHERS  |  source - target = -2
+
